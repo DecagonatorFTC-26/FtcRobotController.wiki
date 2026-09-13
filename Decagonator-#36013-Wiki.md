@@ -355,27 +355,6 @@ Students should not independently copy SDK files from other repositories or upgr
 
 ---
 
-## Recommended Wiki Pages
-
-As this wiki grows, create these additional pages:
-
-* [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)
-* [[Git and GitHub Workflow](https://chatgpt.com/c/Git-and-GitHub-Workflow)](Git-and-GitHub-Workflow)
-* [[Branching Strategy](https://chatgpt.com/c/Branching-Strategy)](Branching-Strategy)
-* [[Pull Request Guide](https://chatgpt.com/c/Pull-Request-Guide)](Pull-Request-Guide)
-* [[Android Studio Setup](https://chatgpt.com/c/Android-Studio-Setup)](Android-Studio-Setup)
-* [[Building and Deploying](https://chatgpt.com/c/Building-and-Deploying)](Building-and-Deploying)
-* [[Robot Hardware Configuration](https://chatgpt.com/c/Robot-Hardware-Configuration)](Robot-Hardware-Configuration)
-* [[Programming Standards](https://chatgpt.com/c/Programming-Standards)](Programming-Standards)
-* [[Mecanum Drive](https://chatgpt.com/c/Mecanum-Drive)](Mecanum-Drive)
-* [[Sensors and Limelight](https://chatgpt.com/c/Sensors-and-Limelight)](Sensors-and-Limelight)
-* [[Pedro Pathing](https://chatgpt.com/c/Pedro-Pathing)](Pedro-Pathing)
-* [[Competition Release Process](https://chatgpt.com/c/Competition-Release-Process)](Competition-Release-Process)
-* [[Troubleshooting](https://chatgpt.com/c/Troubleshooting)](Troubleshooting)
-* [[Useful FTC Resources](https://chatgpt.com/c/Useful-FTC-Resources)](Useful-FTC-Resources)
-
----
-
 ## Important Links
 
 * [[DECAGONATOR Repository](https://github.com/DecagonatorFTC-26/FtcRobotController)](https://github.com/DecagonatorFTC-26/FtcRobotController)

@@ -18,11 +18,11 @@ upstream | Official FIRST FTC repository
             master
 </code></pre><h3>Branch naming convention</h3><p>Every student development branch must follow:</p><pre><code class="language-text">feature/student_name_feature_name
 </code></pre><p>Examples:</p><pre><code class="language-text">feature/arun_motor_test
-feature/priya_color_sensor
-feature/rahul_mecanum_drive
+feature/david_color_sensor
+feature/michael_mecanum_drive
 feature/anika_limelight_detection
-</code></pre><p>Use lowercase letters and underscores. Do not use spaces.</p><hr><h2>Student Development Process</h2><h3>1. Clone the repository</h3><pre><code class="language-bash">git clone https://github.com/DecagonatorFTC-26/FtcRobotController.git
-cd FtcRobotController
+</code></pre><p>Use lowercase letters and underscores. Do not use spaces.</p><hr><h2>Student Development Process</h2><h3>1. Navigate to our development directory 2. Clone the repository</h3><pre><code class="language-bash">/c/FTC/development/
+git clone https://github.com/DecagonatorFTC-26/FtcRobotController.git
 </code></pre><h3>2. Start from the latest integration branch</h3><pre><code class="language-bash">git switch integration
 git pull origin integration
 </code></pre><h3>3. Create your feature branch</h3><pre><code class="language-bash">git switch -c feature/student_name_feature_name

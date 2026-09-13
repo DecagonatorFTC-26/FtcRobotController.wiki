@@ -2,18 +2,16 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Repository Setup and Migration</h1><p>This page explains how students should connect their local FTC Robot Controller project to the new DECAGONATOR organization repository.</p><h2>Repository Locations</h2><h3>Current organization repository</h3><pre><code class="language-text">https://github.com/DecagonatorFTC-26/FtcRobotController
 </code></pre><p>This is the repository all students must use going forward.</p><h3>Previous repository</h3><pre><code class="language-text">https://github.com/decagonatorftc/FtcRobotController
-</code></pre><p>The previous repository is maintained temporarily only to help existing students migrate their work.</p><hr><h2>Which Instructions Should I Follow?</h2>
-<!--StartFragment-->
+</code></pre><p>The previous repository is maintained temporarily only to help existing students migrate their work.</p><hr>
+<h2><span>Which Instructions Should I Follow?</span></h2>
 Your situation | Follow
 -- | --
+You already cloned the old repository | Option A: Migrate Existing Setup
+You have not installed or cloned the project yet | Option B: Clone the New Repository
+Your origin already points to DecagonatorFTC-26 | No migration is required
+You are unsure | Run git remote -v and ask a coach
 
-
-<!--EndFragment-->
-Your situation	Follow
-You already cloned the old repository	[Option A: Migrate Existing Setup](https://github.com/DecagonatorFTC-26/FtcRobotController/wiki/_new?wiki%5Bname%5D=_Sidebar#option-a-migrate-an-existing-setup)
-You have not installed or cloned the project yet	[Option B: Clone the New Repository](https://github.com/DecagonatorFTC-26/FtcRobotController/wiki/_new?wiki%5Bname%5D=_Sidebar#option-b-clone-the-new-repository)
-Your origin already points to DecagonatorFTC-26	No migration is required
-You are unsure	Run git remote -v and ask a coach
+<blockquote><p><strong><span>Important:</span></strong><span> Students with an existing project should not delete their project folder or clone another copy. Changing the Git remote does not affect Android Studio, Java files, Gradle configuration, local branches, or robot code.</span></p></blockquote>
 
 <blockquote><p><strong>Important:</strong> Students with an existing project should not delete their project folder or clone another copy. Changing the Git remote does not affect Android Studio, Java files, Gradle configuration, local branches, or robot code.</p></blockquote><hr><h1>Option A: Migrate an Existing Setup</h1><p>These steps are only for students who previously cloned:</p><pre><code class="language-text">https://github.com/decagonatorftc/FtcRobotController
 </code></pre><h2>Step 1: Open Git Bash</h2><p>Open the existing <code inline="">FtcRobotController</code> folder.</p><p>Right-click inside the folder and select:</p><pre><code class="language-text">Open Git Bash here

@@ -1,6 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>DECAGONATOR FTC Robot Controller Wiki</h1><p>Welcome to the official software wiki for <strong>DECAGONATOR FTC Team</strong>.</p><p>This repository is our team fork of the official <a href="https://github.com/FIRST-Tech-Challenge/FtcRobotController">FIRST Tech Challenge FtcRobotController</a> repository.</p><p>The purpose of this wiki is to help students and coaches consistently develop, review, test, and deploy robot code.</p><hr><h2>Repository Information</h2>
+
 Repository | Purpose
 -- | --
 FIRST-Tech-Challenge/FtcRobotController | Official FIRST FTC SDK repository

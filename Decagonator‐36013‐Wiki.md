@@ -21,7 +21,7 @@ upstream | Official FIRST FTC repository
 feature/david_color_sensor
 feature/michael_mecanum_drive
 feature/anika_limelight_detection
-</code></pre><p>Use lowercase letters and underscores. Do not use spaces.</p><hr><h2>Student Development Process</h2><h3>1. Navigate to our development directory 2. Clone the repository</h3><pre><code class="language-bash">/c/FTC/development/
+</code></pre><p>Use lowercase letters and underscores. Do not use spaces.</p><hr><h2>Student Development Process</h2><h3>1. Navigate to our development directory<br/> 1.1. Clone the repository</h3><pre><code class="language-bash">/c/FTC/development/
 git clone https://github.com/DecagonatorFTC-26/FtcRobotController.git
 </code></pre><h3>2. Start from the latest integration branch</h3><pre><code class="language-bash">git switch integration
 git pull origin integration

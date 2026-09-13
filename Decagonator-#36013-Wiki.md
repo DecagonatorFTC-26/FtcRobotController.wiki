@@ -357,12 +357,12 @@ Students should not independently copy SDK files from other repositories or upgr
 
 ## Important Links
 
-* [[DECAGONATOR Repository](https://github.com/DecagonatorFTC-26/FtcRobotController)](https://github.com/DecagonatorFTC-26/FtcRobotController)
-* [[Official FTC SDK Repository](https://github.com/FIRST-Tech-Challenge/FtcRobotController)](https://github.com/FIRST-Tech-Challenge/FtcRobotController)
-* [[FTC Documentation](https://ftc-docs.firstinspires.org/)](https://ftc-docs.firstinspires.org/)
-* [[Game Manual Zero](https://gm0.org/)](https://gm0.org/)
-* [[REV Robotics Documentation](https://docs.revrobotics.com/)](https://docs.revrobotics.com/)
-* [[Pedro Pathing Documentation](https://pedropathing.com/)](https://pedropathing.com/)
+* [[DECAGONATOR Repository](https://github.com/DecagonatorFTC-26/FtcRobotController)]
+* [[Official FTC SDK Repository](https://github.com/FIRST-Tech-Challenge/FtcRobotController)]
+* [[FTC Documentation](https://ftc-docs.firstinspires.org/)]
+* [[Game Manual Zero](https://gm0.org/)]
+* [[REV Robotics Documentation](https://docs.revrobotics.com/)]
+* [[Pedro Pathing Documentation](https://pedropathing.com/)]
 
 ---
 

@@ -40,7 +40,7 @@ git config --global user.email
 </code></pre><p>Display the Scoop installation location:</p><pre><code class="language-powershell">scoop prefix temurin17-jdk
 </code></pre><h2>Existing OpenJDK 17 installations</h2><p>If your computer already shows:</p><pre><code class="language-text">java version: 17
 javac version: 17
-</code></pre><p>do not install another JDK unless a coach asks you to.</p><p>Multiple Java installations can cause Gradle and Android Studio to use different Java versions.</p><p>If <code inline="">java -version</code> reports Java 8, 11, 21, or another version, stop and ask a coach before changing or uninstalling anything.</p><hr><h1>Step 7: Verify the FTC Gradle Environment</h1><p>Open Git Bash inside the local <code inline="">FtcRobotController</code> folder.</p><p>Run:</p><pre><code class="language-bash">./gradlew --version
+</code></pre><p>do not install another JDK unless a coach asks you to.</p><p>Multiple Java installations can cause Gradle and Android Studio to use different Java versions.</p><p>If <code inline="">java -version</code> reports Java 8, 11, 21, or another version, stop and ask a coach before changing or uninstalling anything.</p><hr><h1>Step 7: Verify the FTC Gradle Environment (Optional)</h1><p>Open Git Bash inside the local <code inline="">FtcRobotController</code> folder.</p><p>Run:</p><pre><code class="language-bash">./gradlew --version
 </code></pre><p>Find the <code inline="">JVM</code> entry in the output.</p><p>It must show Java 17, similar to:</p><pre><code class="language-text">JVM: 17.0.x
 </code></pre><p>Then test the project build:</p><pre><code class="language-bash">./gradlew build
 </code></pre><p>The expected result is:</p><pre><code class="language-text">BUILD SUCCESSFUL
